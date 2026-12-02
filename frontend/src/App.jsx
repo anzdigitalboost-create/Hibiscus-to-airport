@@ -13,6 +13,7 @@ import HomePage from "./pages/HomePage";
 // bookaride.co.nz (see scripts/sync-booking.mjs) and talk to its API via the
 // /api rewrite in vercel.json. Never edit them here.
 import { BookNow } from "./pages/BookNow";
+import HobbitonDayTours from "./pages/HobbitonDayTours";
 
 // --- Lazy loaded public pages ---
 const ServiceAreas = lazy(() => import("./pages/ServiceAreas"));
@@ -110,6 +111,7 @@ function PublicRoutes() {
 
       {/* Booking — shared bookaride.co.nz booking system */}
       <Route path="/book-now" element={<SiteFrame><BookNow /></SiteFrame>} />
+      <Route path="/hobbiton-tours" element={<SiteFrame><HobbitonDayTours /></SiteFrame>} />
       <Route path="/booking" element={<Navigate to="/book-now" replace />} />
 
       {/* FAQ */}
